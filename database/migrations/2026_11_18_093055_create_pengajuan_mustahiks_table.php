@@ -9,7 +9,7 @@ return new class extends Migration
 {
     public function up(): void
     {
-        DB::statement("ALTER TABLE users MODIFY peran ENUM('muzakki','mustahik','admin','petugas_verifikasi','pimpinan') NOT NULL DEFAULT 'muzakki'");
+       // DB::statement("ALTER TABLE users MODIFY peran ENUM('muzakki','mustahik','admin','petugas_verifikasi','pimpinan') NOT NULL DEFAULT 'muzakki'");
 
         Schema::create('pengajuan_mustahik', function (Blueprint $table) {
             $table->id();
